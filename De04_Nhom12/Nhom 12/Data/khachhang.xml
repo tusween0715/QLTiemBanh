@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<khachhang>
+	<danhsachkhachhang>
+		<makh>KH001</makh>
+		<tenkh>Trinh Van An</tenkh>
+		<sdt>0915642223</sdt>
+		<sanphammua loai="1">
+			<tenbanh>Banh kem socola</tenbanh>
+			<kichthuoc>28</kichthuoc>
+			<giaban>250000</giaban>
+			<ngaysx>20-10-2025</ngaysx>
+			<hsd>30-10-2025</hsd>
+		</sanphammua>
+		<sanphammua loai="2">
+			<tenbanh>Banh quy bo</tenbanh>
+			<dongbanh>Viet Nam</dongbanh>
+			<soluong>1</soluong>
+			<ngaysx>25/10/2025</ngaysx>
+			<hsd>25/01/2026</hsd>
+			<giaban>155000</giaban>
+		</sanphammua>
+	</danhsachkhachhang>
+	<danhsachkhachhang>
+		<makh>KH003</makh>
+		<tenkh>Bui Quang Binh</tenkh>
+		<sdt>038125779</sdt>
+		<sanphammua loai="2">
+			<tenbanh>Banh sua chua</tenbanh>
+			<dongbanh>Dai Loan</dongbanh>
+			<soluong>5</soluong>
+			<giaban>25000</giaban>
+			<ngaysx>25-10-2025</ngaysx>
+			<hsd>25-11-2025</hsd>
+		</sanphammua>
+		<sanphammua loai="1">
+			<tenbanh>Banh kem hoa qua</tenbanh>
+			<kichthuoc>32</kichthuoc>
+			<giaban>400000</giaban>
+			<ngaysx>20-10-2025</ngaysx>
+			<hsd>25-10-2025</hsd>
+		</sanphammua>
+		<sanphammua loai="3">
+			<tenbanh>Banh sung trau</tenbanh>
+			<giaban>25000</giaban>
+			<ngaysx>28-09-2025</ngaysx>
+			<hsd>30-09-2025</hsd>
+			<cachbaoquan>Lanh</cachbaoquan>
+		</sanphammua>
+		<sanphammua loai="3">
+			<tenbanh>Banh bong lan</tenbanh>
+			<cachbaoquan>Khong lanh</cachbaoquan>
+			<ngaysx>28/09/2025</ngaysx>
+			<hsd>03/10/2025</hsd>
+			<giaban>30000</giaban>
+		</sanphammua>
+	</danhsachkhachhang>
+	<danhsachkhachhang>
+		<makh>KH007</makh>
+		<tenkh>Nguyen Ha Chi</tenkh>
+		<sdt>0712489651</sdt>
+		<sanphammua loai="3">
+			<tenbanh>Banh bong lan</tenbanh>
+			<cachbaoquan>Khong lanh</cachbaoquan>
+			<ngaysx>28/09/2025</ngaysx>
+			<hsd>03/10/2025</hsd>
+			<giaban>30000</giaban>
+		</sanphammua>
+	</danhsachkhachhang>
+</khachhang>

@@ -1,0 +1,44 @@
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\GUI_QLTiemBanh\bin\Debug\GUI_QLTiemBanh.exe.config
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\GUI_QLTiemBanh\bin\Debug\GUI_QLTiemBanh.exe
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\GUI_QLTiemBanh\bin\Debug\GUI_QLTiemBanh.pdb
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\GUI_QLTiemBanh\bin\Debug\BLL_QLTiemBanh.dll
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\GUI_QLTiemBanh\bin\Debug\DTO_QLTiemBanh.dll
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\GUI_QLTiemBanh\bin\Debug\DAL_QLTiemBanh.dll
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\GUI_QLTiemBanh\bin\Debug\BLL_QLTiemBanh.pdb
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\GUI_QLTiemBanh\bin\Debug\DTO_QLTiemBanh.pdb
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\GUI_QLTiemBanh\bin\Debug\DAL_QLTiemBanh.pdb
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\GUI_QLTiemBanh\obj\Debug\GUI_QLTiemBanh.csproj.AssemblyReference.cache
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\GUI_QLTiemBanh\obj\Debug\GUI_QLTiemBanh.csproj.CoreCompileInputs.cache
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\GUI_QLTiemBanh\obj\Debug\GUI_QLTi.BBF38729.Up2Date
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\GUI_QLTiemBanh\obj\Debug\GUI_QLTiemBanh.exe
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\GUI_QLTiemBanh\obj\Debug\GUI_QLTiemBanh.pdb
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\bin\Debug\GUI_QLTiemBanh.exe.config
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\bin\Debug\GUI_QLTiemBanh.exe
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\bin\Debug\GUI_QLTiemBanh.pdb
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\bin\Debug\BLL_QLTiemBanh.dll
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\bin\Debug\DTO_QLTiemBanh.dll
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\bin\Debug\DAL_QLTiemBanh.dll
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\bin\Debug\BLL_QLTiemBanh.pdb
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\bin\Debug\DTO_QLTiemBanh.pdb
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\bin\Debug\DAL_QLTiemBanh.pdb
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\obj\Debug\GUI_QLTiemBanh.csproj.AssemblyReference.cache
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\obj\Debug\GUI_QLTiemBanh.exe.config
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\obj\Debug\GUI_QLTiemBanh.csproj.CoreCompileInputs.cache
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\obj\Debug\GUI_QLTi.BBF38729.Up2Date
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\obj\Debug\GUI_QLTiemBanh.exe
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\obj\Debug\GUI_QLTiemBanh.pdb
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\bin\Debug\GUI_QLTiemBanh.exe.config
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\bin\Debug\GUI_QLTiemBanh.exe
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\bin\Debug\GUI_QLTiemBanh.pdb
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\bin\Debug\BLL_QLTiemBanh.dll
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\bin\Debug\DTO_QLTiemBanh.dll
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\bin\Debug\DAL_QLTiemBanh.dll
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\bin\Debug\BLL_QLTiemBanh.pdb
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\bin\Debug\DTO_QLTiemBanh.pdb
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\bin\Debug\DAL_QLTiemBanh.pdb
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\obj\Debug\GUI_QLTiemBanh.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\obj\Debug\GUI_QLTiemBanh.exe.config
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\obj\Debug\GUI_QLTiemBanh.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\obj\Debug\GUI_QLTi.BBF38729.Up2Date
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\obj\Debug\GUI_QLTiemBanh.exe
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\GUI_QLTiemBanh\obj\Debug\GUI_QLTiemBanh.pdb

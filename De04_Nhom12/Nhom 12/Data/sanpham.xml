@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<cuahang>
+	<danhsachsanpham>
+		<sanpham loai="1">
+			<tenbanh>Banh kem socola</tenbanh>
+			<kichthuoc>28</kichthuoc>
+			<ngaysx>20/10/2025</ngaysx>
+			<hsd>30/10/2025</hsd>
+			<giaban>250000</giaban>
+		</sanpham>
+		<sanpham loai="1">
+			<tenbanh>Banh kem hoa qua</tenbanh>
+			<kichthuoc>32</kichthuoc>
+			<ngaysx>20/10/2025</ngaysx>
+			<hsd>25/10/2025</hsd>
+			<giaban>400000</giaban>
+		</sanpham>
+		<sanpham loai="2">
+			<tenbanh>Banh sua chua</tenbanh>
+			<dongbanh>Dai Loan</dongbanh>
+			<soluong>100</soluong>
+			<ngaysx>25/10/2025</ngaysx>
+			<hsd>25/11/2025</hsd>
+			<giaban>25000</giaban>
+		</sanpham>
+		<sanpham loai="2">
+			<tenbanh>Banh quy bo</tenbanh>
+			<dongbanh>Viet Nam</dongbanh>
+			<soluong>50</soluong>
+			<ngaysx>25/10/2025</ngaysx>
+			<hsd>25/01/2026</hsd>
+			<giaban>155000</giaban>
+		</sanpham>
+		<sanpham loai="3">
+			<tenbanh>Banh sung trau</tenbanh>
+			<cachbaoquan>Lanh</cachbaoquan>
+			<ngaysx>28/09/2025</ngaysx>
+			<hsd>30/09/2025</hsd>
+			<giaban>25000</giaban>
+		</sanpham>
+		<sanpham loai="3">
+			<tenbanh>Banh bong lan</tenbanh>
+			<cachbaoquan>Khong lanh</cachbaoquan>
+			<ngaysx>28/09/2025</ngaysx>
+			<hsd>03/10/2025</hsd>
+			<giaban>30000</giaban>
+		</sanpham>
+	</danhsachsanpham>
+</cuahang>

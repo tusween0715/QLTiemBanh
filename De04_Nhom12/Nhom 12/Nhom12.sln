@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GUI_QLTiemBanh", "GUI_QLTiemBanh\GUI_QLTiemBanh.csproj", "{3C654674-EC18-4E02-B01F-A5A61BDD6341}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DTO_QLTiemBanh", "DTO_QLTiemBanh\DTO_QLTiemBanh.csproj", "{EE1F7FF0-4E2E-4515-A9D5-592DC440EEE0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL_QLTiemBanh", "DAL_QLTiemBanh\DAL_QLTiemBanh.csproj", "{0A28DAF2-3593-46C4-BC67-B7730CD371A4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLL_QLTiemBanh", "BLL_QLTiemBanh\BLL_QLTiemBanh.csproj", "{8F10A77E-3C6F-4B9B-B54B-EA6D3ECAA190}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Data", "Data", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		Data\khachhang.xml = Data\khachhang.xml
+		Data\sanpham.xml = Data\sanpham.xml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3C654674-EC18-4E02-B01F-A5A61BDD6341}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C654674-EC18-4E02-B01F-A5A61BDD6341}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C654674-EC18-4E02-B01F-A5A61BDD6341}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C654674-EC18-4E02-B01F-A5A61BDD6341}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE1F7FF0-4E2E-4515-A9D5-592DC440EEE0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE1F7FF0-4E2E-4515-A9D5-592DC440EEE0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE1F7FF0-4E2E-4515-A9D5-592DC440EEE0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE1F7FF0-4E2E-4515-A9D5-592DC440EEE0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0A28DAF2-3593-46C4-BC67-B7730CD371A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A28DAF2-3593-46C4-BC67-B7730CD371A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0A28DAF2-3593-46C4-BC67-B7730CD371A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A28DAF2-3593-46C4-BC67-B7730CD371A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F10A77E-3C6F-4B9B-B54B-EA6D3ECAA190}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F10A77E-3C6F-4B9B-B54B-EA6D3ECAA190}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F10A77E-3C6F-4B9B-B54B-EA6D3ECAA190}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F10A77E-3C6F-4B9B-B54B-EA6D3ECAA190}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0BB82E2F-C325-42C1-B51E-78C3A710494D}
+	EndGlobalSection
+EndGlobal

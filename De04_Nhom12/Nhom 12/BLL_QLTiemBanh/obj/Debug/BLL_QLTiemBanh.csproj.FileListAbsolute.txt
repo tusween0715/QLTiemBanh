@@ -1,0 +1,33 @@
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\BLL_QLTiemBanh\bin\Debug\BLL_QLTiemBanh.dll
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\BLL_QLTiemBanh\bin\Debug\BLL_QLTiemBanh.pdb
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\BLL_QLTiemBanh\bin\Debug\DAL_QLTiemBanh.dll
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\BLL_QLTiemBanh\bin\Debug\DTO_QLTiemBanh.dll
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\BLL_QLTiemBanh\bin\Debug\DAL_QLTiemBanh.pdb
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\BLL_QLTiemBanh\bin\Debug\DTO_QLTiemBanh.pdb
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\BLL_QLTiemBanh\obj\Debug\BLL_QLTiemBanh.csproj.AssemblyReference.cache
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\BLL_QLTiemBanh\obj\Debug\BLL_QLTiemBanh.csproj.CoreCompileInputs.cache
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\BLL_QLTiemBanh\obj\Debug\BLL_QLTi.6D3C23FF.Up2Date
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\BLL_QLTiemBanh\obj\Debug\BLL_QLTiemBanh.dll
+C:\Users\AD\Downloads\De04_Nhom12\GUI_QLTiemBanh\BLL_QLTiemBanh\obj\Debug\BLL_QLTiemBanh.pdb
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\bin\Debug\BLL_QLTiemBanh.dll
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\bin\Debug\BLL_QLTiemBanh.pdb
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\bin\Debug\DAL_QLTiemBanh.dll
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\bin\Debug\DTO_QLTiemBanh.dll
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\bin\Debug\DAL_QLTiemBanh.pdb
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\bin\Debug\DTO_QLTiemBanh.pdb
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\obj\Debug\BLL_QLTiemBanh.csproj.AssemblyReference.cache
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\obj\Debug\BLL_QLTiemBanh.csproj.CoreCompileInputs.cache
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\obj\Debug\BLL_QLTi.6D3C23FF.Up2Date
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\obj\Debug\BLL_QLTiemBanh.dll
+C:\Users\AD\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\obj\Debug\BLL_QLTiemBanh.pdb
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\bin\Debug\BLL_QLTiemBanh.dll
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\bin\Debug\BLL_QLTiemBanh.pdb
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\bin\Debug\DAL_QLTiemBanh.dll
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\bin\Debug\DTO_QLTiemBanh.dll
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\bin\Debug\DAL_QLTiemBanh.pdb
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\bin\Debug\DTO_QLTiemBanh.pdb
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\obj\Debug\BLL_QLTiemBanh.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\obj\Debug\BLL_QLTiemBanh.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\obj\Debug\BLL_QLTi.6D3C23FF.Up2Date
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\obj\Debug\BLL_QLTiemBanh.dll
+C:\Users\Admin\Downloads\De04_Nhom12\Nhom 12\BLL_QLTiemBanh\obj\Debug\BLL_QLTiemBanh.pdb
